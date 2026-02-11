@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Brawlers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Todos los Brawlers</h1>
+        <a href="index.html" class="btn btn-small">⬅ Volver al Inicio</a>
+    </header>
+    <div class="controls-container">
+        <input type="text" id="search-input" placeholder="🔍 Buscar Brawler..." oninput="aplicarFiltros()">
+
+        <select id="filter-rarity" onchange="aplicarFiltros()">
+            <option value="all">Todas las Rarezas</option>
+        </select>
+        
+        <select id="filter-class" onchange="aplicarFiltros()">
+            <option value="all">Todas las Clases</option>
+        </select>
+        <select id="sort-order" onchange="aplicarFiltros()">
+            <option value="asc">Nombre (A - Z)</option>
+            <option value="desc">Nombre (Z - A)</option>
+        </select>
+    </div>
+
+    <div id="data-container">
+        <p>Cargando datos de la API...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
